@@ -1,0 +1,14 @@
+C:\Users\jerem\Documents\Fundamentando\bin\Debug\net8.0\Fundamentando.exe
+C:\Users\jerem\Documents\Fundamentando\bin\Debug\net8.0\Fundamentando.deps.json
+C:\Users\jerem\Documents\Fundamentando\bin\Debug\net8.0\Fundamentando.runtimeconfig.json
+C:\Users\jerem\Documents\Fundamentando\bin\Debug\net8.0\Fundamentando.dll
+C:\Users\jerem\Documents\Fundamentando\bin\Debug\net8.0\Fundamentando.pdb
+C:\Users\jerem\Documents\Fundamentando\obj\Debug\net8.0\Fundamentando.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jerem\Documents\Fundamentando\obj\Debug\net8.0\Fundamentando.AssemblyInfoInputs.cache
+C:\Users\jerem\Documents\Fundamentando\obj\Debug\net8.0\Fundamentando.AssemblyInfo.cs
+C:\Users\jerem\Documents\Fundamentando\obj\Debug\net8.0\Fundamentando.csproj.CoreCompileInputs.cache
+C:\Users\jerem\Documents\Fundamentando\obj\Debug\net8.0\Fundamentando.dll
+C:\Users\jerem\Documents\Fundamentando\obj\Debug\net8.0\refint\Fundamentando.dll
+C:\Users\jerem\Documents\Fundamentando\obj\Debug\net8.0\Fundamentando.pdb
+C:\Users\jerem\Documents\Fundamentando\obj\Debug\net8.0\Fundamentando.genruntimeconfig.cache
+C:\Users\jerem\Documents\Fundamentando\obj\Debug\net8.0\ref\Fundamentando.dll
